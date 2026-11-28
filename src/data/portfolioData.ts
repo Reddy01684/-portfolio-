@@ -69,9 +69,9 @@ export const HERO_QUICK_FILTERS = [
 ];
 
 export const STATS_DATA: StatItem[] = [
-  { id: 'projects', value: 120, suffix: '+', label: 'Projects Completed' },
+  { id: 'projects', value: 10, suffix: '+', label: 'Projects Completed' },
   { id: 'satisfaction', value: 98, suffix: '%', label: 'Client Satisfaction' },
-  { id: 'brands', value: 50, suffix: '+', label: 'Brands & Creators' },
+  { id: 'brands', value: 10, suffix: '+', label: 'Brands & Creators' },
 ];
 
 export const PRELOADED_PROJECTS: ProjectItem[] = [

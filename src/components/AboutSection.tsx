@@ -53,11 +53,11 @@ export function AboutSection() {
               <figure className="glass-crimson-solid relative rotate-[4deg] rounded-2xl p-3.5 pb-6 shadow-[0_24px_60px_rgba(0,0,0,0.65)] transition-[transform,border-color,box-shadow] duration-300 ease-[cubic-bezier(0.16,1,0.3,1)] hover:rotate-0 hover:border-[#ff3b3b]/60 hover:shadow-[0_28px_72px_rgba(229,29,37,0.22)]">
                 <div className="overflow-hidden rounded-xl border border-white/10 bg-[#0c0506]">
                   <img
-                    src={ASSETS.bwPortrait}
+                    src={ASSETS.heroPortrait}
                     alt="Dhanush Reddy monochrome editorial portrait"
                     loading="lazy"
                     referrerPolicy="no-referrer"
-                    className="aspect-[4/5] w-full object-cover object-top grayscale contrast-125"
+                    className="aspect-[4/5] w-full object-cover object-[50%_76%] grayscale contrast-[1.15]"
                   />
                 </div>
                 <figcaption className="mt-4 flex items-center justify-between px-1">
